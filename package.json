@@ -1,0 +1,38 @@
+{
+  "name": "disk-doctor",
+  "version": "0.1.0",
+  "description": "DSH C-drive scanner & space analyzer: 扫描 C 盘，识别每个大目录属于哪个软件、是什么组件、能否删除，第一版只体检不删除。",
+  "type": "module",
+  "main": "src/host/index.js",
+  "license": "MIT",
+  "exports": {
+    ".": {
+      "default": "./src/host/index.js"
+    },
+    "./client": {
+      "default": "./src/client/bundle.js"
+    },
+    "./core/*": "./src/core/*",
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": [],
+      "immediately": false
+    }
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE",
+    "github-research"
+  ],
+  "scripts": {
+    "cli": "node src/cli/main.js"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "^0.1.0-rc.6",
+    "@deepseek-ai/cordis": "^4.0.1"
+  }
+}

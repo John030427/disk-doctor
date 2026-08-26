@@ -1,0 +1,8 @@
+# 运行日志与本机文件（不入库）
+*.log
+restart-dsh-web.cmd
+refresh-install.ps1
+bios-screenshot.png
+node_modules/
+*.tgz
+.DS_Store
